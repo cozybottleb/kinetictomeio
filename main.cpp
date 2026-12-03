@@ -18,31 +18,18 @@ void reverse_digits() {
     (void)reversed;
 }
 
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
-void average_values() {
-    int values[3] = {12, 18, 24};
-    int total = values[0] + values[1] + values[2];
-    int average = total / 3;
-    (void)average;
-}
-
 extern "C" int radiant_thorn();
-extern "C" void still_kite();
-extern "C" void amber_grove();
-extern "C" void clever_haven();
+extern "C" void cedar_canyon();
+extern "C" void quiet_kite();
+extern "C" void still_ripple();
+extern "C" void calm_hollow();
 
 int main() {
     binomial_small();
     reverse_digits();
-    small_factorial();
-    average_values();
-    still_kite();
-    amber_grove();
-    clever_haven();
+    cedar_canyon();
+    quiet_kite();
+    still_ripple();
+    calm_hollow();
     return radiant_thorn();
 }
