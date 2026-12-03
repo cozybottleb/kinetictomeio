@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void binomial_small() {
-    int n = 6, k = 2;
-    int result = 1;
-    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
-    (void)result;
-}
-
 void reverse_digits() {
     int n = 12345;
     int reversed = 0;
@@ -19,17 +12,12 @@ void reverse_digits() {
 }
 
 extern "C" int radiant_thorn();
-extern "C" void cedar_canyon();
-extern "C" void quiet_kite();
-extern "C" void still_ripple();
-extern "C" void calm_hollow();
+extern "C" void subtle_canyon();
+extern "C" void verdant_ember();
 
 int main() {
-    binomial_small();
     reverse_digits();
-    cedar_canyon();
-    quiet_kite();
-    still_ripple();
-    calm_hollow();
+    subtle_canyon();
+    verdant_ember();
     return radiant_thorn();
 }
