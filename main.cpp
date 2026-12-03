@@ -11,13 +11,28 @@ void reverse_digits() {
     (void)reversed;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int radiant_thorn();
-extern "C" void subtle_canyon();
-extern "C" void verdant_ember();
+extern "C" void clever_cove();
+extern "C" void hidden_fjord();
 
 int main() {
     reverse_digits();
-    subtle_canyon();
-    verdant_ember();
+    binomial_small();
+    small_factorial();
+    clever_cove();
+    hidden_fjord();
     return radiant_thorn();
 }
